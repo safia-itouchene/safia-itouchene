@@ -9,7 +9,7 @@
 <br/><br/>
 
 <a href="https://safia-itouchene.github.io/safiadev-portfolio/">
-  <img src="https://img.shields.io/badge/Visit%20My-Portfolio-A855F7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Visit my portfolio"/>
+  <img src="https://img.shields.io/badge/Visit%20My-Portfolio-A855F7?style=for-the-badge&logoColor=white" alt="Visit my portfolio"/>
 </a>
 
 <br/><br/>
