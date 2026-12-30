@@ -34,18 +34,6 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 Featured Projects
-
-- 🩺 **[Health Predict](https://github.com/safia-itouchene/Health_Predict)**: predicts disease risk from medical history and family relationships.
-  <br/>`TypeScript` `Graph Attention Networks` `LSTM`
-- 🛍️ **[Craft and Case](https://github.com/safia-itouchene/craftandcase)**: a fullstack e-commerce shop.
-  <br/>`Next.js 14` `TypeScript` `PostgreSQL` `Tailwind CSS`
-- 💬 **[Next Social Media](https://github.com/safia-itouchene/nextsocialmedia)**: a fullstack social media app.
-  <br/>`React 19` `Next.js 15` `MySQL`
-- ⚙️ **[MiniLang](https://github.com/safia-itouchene/MiniLang)**: a compiler for the MiniLang language.
-  <br/>`C` `Flex` `Bison`
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
